@@ -3,4 +3,4 @@ Hi! My name is Salvador, and I developed this program to visualize reflectance s
 
 If you end up using it, I would really appreciate a mention or credit if it has been useful to you. Thanks for reading, and I hope this little tool helps you out!
 
-Special thanks to Bertrans Lacroix for the original idea.
+Special thanks to Bertrand Lacroix for the original idea.
